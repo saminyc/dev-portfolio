@@ -1,4 +1,5 @@
 
+// Profile and Experience types for the portfolio data
 export interface Profile {
   name: string;
   role: string;
@@ -21,6 +22,8 @@ export interface Experience {
   technologies: string[];
   companyUrl?: string;
 }
+
+// Project type for the portfolio data
 export type ProjectStatus =
   | "completed"
   | "in-progress"
